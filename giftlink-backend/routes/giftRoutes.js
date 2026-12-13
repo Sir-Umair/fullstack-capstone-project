@@ -1,4 +1,7 @@
-﻿router.get('/', async (req, res) => {
+﻿const express = require('express');
+const router = express.Router();
+const connectToDatabase = require('../models/db');
+router.get('/', async (req, res) => {
     try {
         const db = await connectToDatabase();
         const collection = db.collection("gifts");
@@ -44,5 +47,6 @@ router.post('/', async (req, res, next) => {
 });
 
 module.exports = router;
+
 
 
