@@ -1,0 +1,3 @@
+﻿curl -i -X POST http://localhost:3060/api/auth/login -H "Content-Type: application/json" -d '{"email":"umair.test@example.com","password":"Pass1234"}'
+
+HTTP/1.1 200 OK X-Powered-By: Express Access-Control-Allow-Origin: * Content-Type: application/json; charset=utf-8 Content-Length: 232 ETag: W/"e8-793jOV2EyP5j7I58DVZs1ZXTOso" Date: Sun, 13 Dec 2026 08:18:33 GMT Connection: keep-alive Keep-Alive: timeout=5  {"authtoken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiNmIxZTU0ZDhhOWVhMWIyODMwMjU4YWI4In0sImlhdCI6MTc5NzE0OTkxM30.kdPkpt5aCm2WY2zQV9iY2UHZhpuLZ6HX4ujJBm0sejQ","userName":"Umair","userEmail":"umair.test@example.com"}
