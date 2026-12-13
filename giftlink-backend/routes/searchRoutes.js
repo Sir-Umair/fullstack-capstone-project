@@ -1,4 +1,4 @@
-const express = require('express');
+﻿const express = require('express');
 const router = express.Router();
 const connectToDatabase = require('../models/db');
 
@@ -11,12 +11,25 @@ router.get('/', async (req, res, next) => {
         // Initialize the query object
         let query = {};
 
-        // Filter by category if provided
-        if (req.query.category && req.query.category.trim() !== "") {
-            query.category = req.query.category;
+        // Add the name filter to the query if the name parameter is not empty
+        if (req.query.name && req.query.name.trim() !== "") {
+            query.name = { $regex: req.query.name, $options: "i" };
         }
 
+        // Add category, condition, and age filters to the query
+        if (req.query.category) {
+            query.category = req.query.category;
+        }
+        if (req.query.condition) {
+            query.condition = req.query.condition;
+        }
+        if (req.query.age_years) {
+            query.age_years = { $lte: parseInt(req.query.age_years) };
+        }
+
+        // Fetch filtered gifts
         const gifts = await collection.find(query).toArray();
+
         res.json(gifts);
     } catch (e) {
         next(e);
