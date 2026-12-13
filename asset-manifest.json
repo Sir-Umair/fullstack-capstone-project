@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fullstack-capstone-project/static/css/main.3ed4ceed.css",
+    "main.js": "/fullstack-capstone-project/static/js/main.69f02cd6.js",
+    "index.html": "/fullstack-capstone-project/index.html",
+    "main.3ed4ceed.css.map": "/fullstack-capstone-project/static/css/main.3ed4ceed.css.map",
+    "main.69f02cd6.js.map": "/fullstack-capstone-project/static/js/main.69f02cd6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3ed4ceed.css",
+    "static/js/main.69f02cd6.js"
+  ]
+}
